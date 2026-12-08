@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ultimo Deseo/04.3 - Etapas de la campaña.md",
+                "file": "Ultimo Deseo/06 - Sesiones.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "04.3 - Etapas de la campaña"
+              "title": "06 - Sesiones"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Ultimo Deseo/04.3 - Etapas de la campaña.md",
+                "file": "Ultimo Deseo/06 - Sesiones.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Ultimo Deseo/04.3 - Etapas de la campaña.md",
+                "file": "Ultimo Deseo/06 - Sesiones.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Ultimo Deseo/04.3 - Etapas de la campaña.md",
+                "file": "Ultimo Deseo/06 - Sesiones.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,6 +190,7 @@
   },
   "active": "b84fdc20e2b08032",
   "lastOpenFiles": [
+    "Ultimo Deseo/04.3 - Etapas de la campaña.md",
     "Ultimo Deseo/04.2 - Premisa y conflicto central.md",
     "Ultimo Deseo/04.1 - Estructura de la campaña.md",
     "Ultimo Deseo/Resumen de Chat gpt.md",
