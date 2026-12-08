@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ultimo Deseo/04.1 - Estructura.md",
+                "file": "Ultimo Deseo/02.4 - Combate naval.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "04.1 - Estructura"
+              "title": "02.4 - Combate naval"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Ultimo Deseo/04.1 - Estructura.md",
+                "file": "Ultimo Deseo/02.4 - Combate naval.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Ultimo Deseo/04.1 - Estructura.md",
+                "file": "Ultimo Deseo/02.4 - Combate naval.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Ultimo Deseo/04.1 - Estructura.md",
+                "file": "Ultimo Deseo/02.4 - Combate naval.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,14 +190,14 @@
   },
   "active": "b84fdc20e2b08032",
   "lastOpenFiles": [
-    "Ultimo Deseo/02.4 - Combate naval.md",
+    "Ultimo Deseo/02.5 - Athanat.md",
     "Ultimo Deseo/02.2 - Reparación y mantenimiento.md",
     "Ultimo Deseo/02.1 - Gestión de recursos.md",
-    "Ultimo Deseo/02.5 - Athanat.md",
+    "Ultimo Deseo/04.1 - Estructura.md",
+    "Ultimo Deseo/02.4 - Combate naval.md",
     "Ultimo Deseo/03 - Personajes y Organizaciones.md",
     "Ultimo Deseo/03.1 - Personajes principales.md",
     "Ultimo Deseo/02.3 - Responsabilidades navales.md",
-    "Ultimo Deseo/04.1 - Estructura.md",
     "Ultimo Deseo/04 - Aventuras.md",
     "Ultimo Deseo/03.4 - Organizaciones.md",
     "Ultimo Deseo/03.3 - Personajes secundarios.md",
