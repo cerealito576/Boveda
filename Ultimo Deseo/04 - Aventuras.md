@@ -6,21 +6,21 @@ Aquí se registran los elementos que dan dirección a la campaña y permiten man
 
 ## Apartados
 
-- [[04.1 - Estructura de la campaña]]
+- [[04.1 - Estructura]]
     
-- [[04.2 - Premisa y conflicto central]]
+- [[04.2 - Premisa y conflicto]]
     
-- [[04.3 - Etapas de la campaña]]
+- [[04.3 - Etapas]]
     
 - [[04.4 - Historia principal]]
     
 - [[04.5 - Travesías]]
     
-- [[04.6 - Destinos y objetivos]]
+- [[04.6 - Destinos]]
     
-- [[04.7 - Misterios e hilos narrativos]]
+- [[04.7 - Misterios]]
     
-- [[04.8 - Consecuencias y desenlaces]]
+- [[04.8 - Desenlaces]]
     
 
 ## Consideraciones generales
