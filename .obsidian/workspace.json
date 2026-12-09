@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ultimo Deseo/02.4 - Combate naval.md",
+                "file": "Ultimo Deseo/06 - Sesiones.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "02.4 - Combate naval"
+              "title": "06 - Sesiones"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Ultimo Deseo/02.4 - Combate naval.md",
+                "file": "Ultimo Deseo/06 - Sesiones.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Ultimo Deseo/02.4 - Combate naval.md",
+                "file": "Ultimo Deseo/06 - Sesiones.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Ultimo Deseo/02.4 - Combate naval.md",
+                "file": "Ultimo Deseo/06 - Sesiones.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,29 +190,29 @@
   },
   "active": "b84fdc20e2b08032",
   "lastOpenFiles": [
+    "Ultimo Deseo/04.2 - Premisa y conflicto.md",
+    "Ultimo Deseo/04.3 - Etapas.md",
+    "Ultimo Deseo/04.1 - Estructura.md",
+    "Ultimo Deseo/02.4 - Combate naval.md",
     "Ultimo Deseo/02.2 - Reparación y mantenimiento.md",
     "Ultimo Deseo/03 - Personajes y Organizaciones.md",
     "Ultimo Deseo/02.5 - Athanat.md",
-    "Ultimo Deseo/02.4 - Combate naval.md",
     "Ultimo Deseo/02.3 - Responsabilidades navales.md",
     "Ultimo Deseo/02.1 - Gestión de recursos.md",
     "Ultimo Deseo/02 - Sistema Naval.md",
     "Ultimo Deseo/01 - Mundo.md",
     "Ultimo Deseo/00 - Información General.md",
     "Ultimo Deseo/zPendiente.md",
-    "Ultimo Deseo/04.1 - Estructura.md",
     "Ultimo Deseo/03.1 - Personajes principales.md",
     "Ultimo Deseo/04 - Aventuras.md",
     "Ultimo Deseo/03.4 - Organizaciones.md",
     "Ultimo Deseo/03.3 - Personajes secundarios.md",
     "Ultimo Deseo/03.2 - Tripulación.md",
     "Ultimo Deseo/Recursos/Pasted image 20261208152135.png",
-    "Ultimo Deseo/04.2 - Premisa y conflicto.md",
     "Ultimo Deseo/04.8 - Desenlaces.md",
     "Ultimo Deseo/04.7 - Misterios.md",
     "Ultimo Deseo/04.6 - Destinos.md",
     "Ultimo Deseo/04.4 - Historia principal.md",
-    "Ultimo Deseo/04.3 - Etapas.md",
     "Ultimo Deseo/06 - Sesiones.md",
     "Ultimo Deseo/Resumen de Chat gpt.md",
     "Ultimo Deseo/Ultimo Deseo.md"
