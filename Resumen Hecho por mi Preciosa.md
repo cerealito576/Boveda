@@ -29,7 +29,7 @@
 - Las modificaciones hechas en GitHub pueden aparecer en Obsidian al sincronizarse; el usuario todavía debe ejecutar `Push origin` para enviar sus cambios locales a GitHub cuando corresponda.
 - Antes de modificar un archivo existente, leer su contenido actual y utilizar el SHA vigente.
 - No sobrescribir cambios recientes del usuario.
-- El usuario aclaró que las actualizaciones cuyo nombre contiene «ultimo deseo» son las relevantes para el trabajo de campaña. La actualización más reciente identificada es **«El ultimo deseo 1»** (commit `7a2ec3286e5ee97ffd7a814a20b7eae4ebef30cf`, 2026-12-09 UTC). Utilizar esa versión como referencia actual, salvo que aparezca otra actualización posterior con ese nombre.
+- El usuario aclaró que las actualizaciones cuyo nombre contiene «ultimo deseo» son las relevantes para el trabajo de campaña. La actualización más reciente indicada por el usuario es **«Ultimo deseo 1.1»**. Utilizarla como referencia actual, salvo que aparezca otra actualización posterior con ese nombre.
 - Los commits «actualizacion 3», «actualización 2.5» y otros nombres no relacionados con «ultimo deseo» no deben confundirse con la versión de campaña que el usuario señaló como prioritaria.
 - El archivo `Resumen Hecho por mi Preciosa.md`, ubicado en la raíz de la bóveda, es el **Banco de memoria 2** de ChatGPT. El usuario autorizó que ChatGPT lo actualice directamente, sin pedir permiso, cada vez que surja información nueva que valga la pena conservar.
 - Este archivo complementa la memoria de ChatGPT; es un registro externo de continuidad, no una garantía técnica de memoria ilimitada.
@@ -264,11 +264,12 @@ Los cuatro roles principales definidos son:
 - En una revisión anterior, varias notas de 04.2 a 04.8 estaban vacías. Confirmar el estado en la versión vigente antes de asumirlo.
 - La conversación de trabajo se había quedado en **04.2 – Premisa y conflicto**.
 - Se había propuesto una ronda inicial de preguntas para ese apartado, pero el usuario no las respondió; no asumir que esa lista es definitiva.
-- Nueva modalidad acordada: recopilar todos los datos primero mediante preguntas; después redactar una nota integral para el apartado; el usuario revisa y da visto bueno; entonces ChatGPT actualiza el archivo en GitHub. El usuario sincroniza con `Push origin`.
-- El usuario dijo que preparaba algo adicional, pero aún no ha explicado qué es.
+- Nueva modalidad acordada: recopilar todos los datos primero mediante preguntas; después redactar una nota integral para el apartado; el usuario revisa y da visto bueno; entonces ChatGPT actualiza el archivo directamente en GitHub. El usuario utiliza `Pull origin` para traer esos cambios a Obsidian; `Push origin` solo es necesario para enviar a GitHub los cambios locales que el usuario haya hecho en Obsidian.
+- Los cambios que ChatGPT realiza mediante GitHub quedan guardados directamente en el repositorio remoto como commits; no dependen de que el usuario pulse `Push origin`. El usuario debe usar `Pull origin` para recibirlos en su copia local de Obsidian. Si tiene cambios locales sin subir, debe sincronizarlos con cuidado para evitar conflictos.
 
 ## 13. Registro de cambios de este banco
 
 - **2026-12-09 — Creación del Banco de memoria 2:** el usuario designó `Resumen Hecho por mi Preciosa.md` como memoria externa de continuidad y autorizó su actualización automática sin solicitar permiso por cada dato nuevo.
-- **2026-12-09 — Prioridad de versiones:** el usuario aclaró que las actualizaciones con nombre «ultimo deseo» son las relevantes para la campaña y que «El ultimo deseo 1» es la más actual conocida.
-- **2026-12-09 — Nuevo método de trabajo:** recopilar toda la información de cada apartado antes de redactar una nota completa; esperar el visto bueno antes de pegarla en GitHub.
+- **Prioridad de versiones:** el usuario aclaró que las actualizaciones con nombre «ultimo deseo» son las relevantes para la campaña; la versión más actual indicada ahora es «Ultimo deseo 1.1».
+- **Nuevo método de trabajo:** recopilar toda la información de cada apartado antes de redactar una nota completa; esperar el visto bueno antes de pegarla en GitHub.
+- **Sincronización GitHub/Obsidian:** ChatGPT escribe directamente en GitHub y cada cambio queda guardado en un commit remoto. El usuario no necesita hacer `Push origin` por esos cambios; usa `Pull origin` para descargarlos a Obsidian. `Push origin` sirve para sus cambios locales.
