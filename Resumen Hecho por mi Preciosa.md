@@ -58,6 +58,38 @@
 - Tras la muerte de Lois, los jugadores asumen el liderazgo y reorganizan las responsabilidades.
 - El Athanat es el hogar de la tripulación y un elemento central de la campaña.
 
+## 4.1 Ampliación de la premisa y el conflicto — contrastada con «Ultimo deseo 1.1»
+
+### Información que conocen los jugadores al inicio
+- Al comienzo solo saben que deben transportar suministros. No conocen el destino ni el propósito del viaje.
+- Notan que llevan más suministros de los habituales, pero decidir si sospechan o lo aceptan con normalidad queda en manos de los jugadores.
+- Durante la parada en la isla mercantil, Lois les ordena comprar una cantidad extraordinaria de suministros.
+- Poco después de abandonar la isla, Lois revela el destino para evitar que ocultar demasiados detalles alimente aún más la curiosidad de la tripulación. Aun así, los jugadores no saben dónde se encuentra ese destino ni por qué deben ir allí.
+- La enfermedad de Lois es conocida por toda la tripulación desde el comienzo. No conocen con certeza qué enfermedad padece ni cómo tratarla; su deterioro progresivo hará que los síntomas se vuelvan cada vez más evidentes. No tratar la enfermedad como un secreto.
+
+### Motivos y secretismo de Lois
+- Lois oculta el propósito del viaje y los detalles del arma de Dread porque teme que, si la tripulación conoce demasiada información, quiera cambiar los planes.
+- Su objetivo es que sus tripulantes se limiten a entregar el arma en el santuario y no se interesen por descubrir cómo utilizarla.
+- Lois intentará acompañar a la tripulación todo lo que pueda, pero su muerte está prevista aproximadamente a mitad o hacia el final del capítulo II.
+- La motivación inicial de la historia es la determinación de Lois por salvar a su tripulación. Después de su muerte, el impulso narrativo debe proceder principalmente de la curiosidad de los jugadores.
+
+### Escarlata y la isla mercantil
+- Durante la parada, unos bandidos comienzan a robar suministros. Escarlata persigue a un par de ellos y es emboscada en un callejón.
+- Su desaparición deriva de esa persecución y emboscada; no es una conspiración independiente ni un acontecimiento sin relación con el robo.
+- Los jugadores deciden cómo reaccionar ante las órdenes de comprar suministros y ante las circunstancias de la isla. No se presupone que sospechen ni que permanezcan indiferentes.
+
+### Dread y revelación progresiva
+- Dread es conocido por los piratas: no ocupa el primer puesto entre los piratas legendarios más temidos, pero tampoco es una figura menor.
+- Los jugadores no deben saber al inicio que Dread los está siguiendo. Puede haber menciones o pistas sobre él mucho más adelante, sin revelar prematuramente que está tras el Athanat.
+- La tripulación irá encontrando pistas y herramientas que le permitirán reconstruir lo que Lois sabía.
+- En una etapa avanzada de la campaña descubrirán el conjuro que conecta la pistola de Dread con Lois y el Athanat, y comprenderán que están en peligro.
+- No confundir el conocimiento público de la reputación de Dread con el conocimiento de que persigue al Athanat.
+
+### Libertad de abandonar la misión y cuenta regresiva
+- Los jugadores pueden decidir abandonar la misión y tomar otro rumbo.
+- Si Lois ya ha muerto, esa decisión activa una cuenta regresiva.
+- Si la tripulación supera el límite de esa cuenta regresiva, el galeón de Dread aparecerá frente al Athanat y la campaña terminará en derrota para los jugadores.
+
 ## 5. Estructura de aventuras y ritmo
 
 - La campaña se divide en capítulos. Inicialmente se contemplaron cuatro capítulos suficientemente largos, pero el usuario puede modificar esa cantidad.
