@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "06 - Sesiones"
             }
+          },
+          {
+            "id": "28d6639e87a7cff6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Resumen Hecho por mi Preciosa.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Resumen Hecho por mi Preciosa"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -99,7 +114,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Ultimo Deseo/06 - Sesiones.md",
+                "file": "Resumen Hecho por mi Preciosa.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +133,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Ultimo Deseo/06 - Sesiones.md",
+                "file": "Resumen Hecho por mi Preciosa.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +176,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Ultimo Deseo/06 - Sesiones.md",
+                "file": "Resumen Hecho por mi Preciosa.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,10 +203,11 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "b84fdc20e2b08032",
+  "active": "28d6639e87a7cff6",
   "lastOpenFiles": [
-    "Ultimo Deseo/05 - Biblioteca.md",
     "Ultimo Deseo/06 - Sesiones.md",
+    "Resumen Hecho por mi Preciosa.md",
+    "Ultimo Deseo/05 - Biblioteca.md",
     "Ultimo Deseo/04.2 - Premisa y conflicto.md",
     "Ultimo Deseo/04.3 - Etapas.md",
     "Ultimo Deseo/04.1 - Estructura.md",
@@ -215,7 +231,6 @@
     "Ultimo Deseo/04.7 - Misterios.md",
     "Ultimo Deseo/04.6 - Destinos.md",
     "Ultimo Deseo/04.4 - Historia principal.md",
-    "Ultimo Deseo/Resumen de Chat gpt.md",
-    "Ultimo Deseo/Ultimo Deseo.md"
+    "Ultimo Deseo/Resumen de Chat gpt.md"
   ]
 }
