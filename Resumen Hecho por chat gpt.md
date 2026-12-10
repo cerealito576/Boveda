@@ -92,7 +92,7 @@
 
 ## 5. Estructura de aventuras y ritmo
 
-- La campaña se divide en capítulos. Inicialmente se contemplaron cuatro capítulos suficientemente largos, pero el usuario puede modificar esa cantidad.
+- La campaña cuenta ahora con seis capítulos: 0, I, II, III, IV y V. El capítulo 0 será introductorio e incluirá la Sesión 0; el nuevo capítulo III se incorporó después del capítulo II. Ambos están por desarrollar. Los capítulos originales III y IV pasaron a ser IV y V.
 - La campaña progresa por días de viaje, no por sesiones.
 - «Historia Principal»: acontecimientos preparados con objetivos concretos, conectados en secuencias narrativas.
 - «Travesía»: el tiempo entre acontecimientos principales; navegación, vida a bordo, eventos aleatorios, roleo y gestión del barco. No tiene por defecto un destino u objetivo independiente; forma parte de la progresión narrativa y puede conducir a un acontecimiento principal.
