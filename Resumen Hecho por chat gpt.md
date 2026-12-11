@@ -1,4 +1,4 @@
-# Banco de memoria 2 — Resumen Hecho por mi Preciosa
+# Banco de memoria 2 — Resumen Hecho por mi chat gpt
 
 > Documento de continuidad para el trabajo entre el usuario y ChatGPT. Su propósito es conservar decisiones, preferencias, contexto y acuerdos que puedan perderse entre conversaciones. Actualizar cuando aparezca información nueva y relevante, sin esperar a que el usuario lo solicite.
 
@@ -31,7 +31,6 @@
 - No sobrescribir cambios recientes del usuario.
 - El usuario aclaró que las actualizaciones cuyo nombre contiene «ultimo deseo» son las relevantes para el trabajo de campaña. La actualización más reciente indicada por el usuario es **«Ultimo deseo 1.1»**. Utilizarla como referencia actual, salvo que aparezca otra actualización posterior con ese nombre.
 - Los commits «actualizacion 3», «actualización 2.5» y otros nombres no relacionados con «ultimo deseo» no deben confundirse con la versión de campaña que el usuario señaló como prioritaria.
-- El archivo `Resumen Hecho por mi Preciosa.md`, ubicado en la raíz de la bóveda, es el **Banco de memoria 2** de ChatGPT. El usuario autorizó que ChatGPT lo actualice directamente, sin pedir permiso, cada vez que surja información nueva que valga la pena conservar.
 - Este archivo complementa la memoria de ChatGPT; es un registro externo de continuidad, no una garantía técnica de memoria ilimitada.
 - No eliminar ni sustituir información anterior del banco sin motivo. Mantener el contenido acumulativo, ordenado y corregirlo si el usuario cambia una decisión.
 
